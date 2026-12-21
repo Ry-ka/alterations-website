@@ -94,14 +94,14 @@ p { margin: 0; }
 .pill.pink { background: var(--pink-soft); color: #8A2550; }
 
 /* How it works */
-.steps { position: relative; background: var(--teal); color: #fff; padding: 72px 0; overflow: hidden; }
-.steps .eyebrow { color: #FFD3E2; }
+.steps { position: relative; background: #196868; color: #fff; padding: 72px 0; overflow: hidden; }
+.steps .eyebrow { color: #FFE4EE; }
 .steps .script-title { color: #fff; }
 .ring { position: absolute; right: 40px; top: -60px; width: 240px; height: 240px; border: 3px dashed rgba(255, 255, 255, .16); border-radius: 50%; }
-.step { background: rgba(255, 255, 255, .10); border: 1px solid rgba(255, 255, 255, .22); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.step { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .22); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
 .step-num { font-family: var(--script); font-size: 56px; line-height: 1; color: #FFD3E2; }
 .step h3 { font-size: 21px; }
-.step p { color: #E6F5F3; }
+.step p { color: #FFFFFF; }
 
 /* Gallery */
 .gallery { padding: 72px 0; }
@@ -115,6 +115,17 @@ p { margin: 0; }
 .quote-mark { font-family: Georgia, serif; font-size: 72px; line-height: .6; height: 36px; color: #E79BB8; }
 .review blockquote { margin: 0; font-size: 17px; }
 .review figcaption { font-weight: 900; color: var(--pink); }
+
+/* FAQ */
+.faq { padding: 72px 0 0; }
+.faq-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.faq details { background: #fff; border-radius: 18px; box-shadow: var(--shadow); }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 56px 20px 24px; font-weight: 800; font-size: 18px; position: relative; border-radius: 18px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: var(--pink-soft); color: var(--pink); font-size: 22px; line-height: 30px; text-align: center; }
+.faq details[open] summary::after { content: "–"; }
+.faq summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.faq details p { padding: 0 24px 22px; }
 
 /* Contact */
 .contact { padding: 72px 0; }
