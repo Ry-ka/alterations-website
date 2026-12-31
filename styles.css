@@ -118,6 +118,8 @@ p { margin: 0; }
 .quote-mark { font-family: Georgia, serif; font-size: 72px; line-height: .6; height: 36px; color: #E79BB8; }
 .review blockquote { margin: 0; font-size: 17px; }
 .review figcaption { font-weight: 900; color: var(--pink); }
+.review-source { font-weight: 600; color: var(--muted); }
+.review-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 640px)); justify-content: center; }
 
 /* FAQ */
 .faq { padding: 72px 0 0; }
