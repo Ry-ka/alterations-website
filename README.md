@@ -1,6 +1,6 @@
 # Alterations website
 
-One-page website for a home alterations studio in Thornton, CO. Plain HTML and CSS, hosted free on GitHub Pages.
+One-page website for a home alterations studio in Thornton, CO, live at https://alterationsbyjulie.com/. Plain HTML and CSS, hosted free on GitHub Pages. Keep the CNAME file: it holds the custom domain.
 
 ## Files
 - `index.html`: all the page content
