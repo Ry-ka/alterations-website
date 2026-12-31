@@ -111,6 +111,14 @@
 }
   </script>
 
+  <!-- Google tag (visit stats) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-55HW75C5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -129,7 +137,7 @@
       <a class="nav-link" href="#work">Our Work</a>
       <a class="nav-link" href="#reviews">Reviews</a>
       <a class="nav-link" href="#faq">FAQ</a>
-      <a class="btn btn-teal" href="https://www.facebook.com/share/1Ek2Q4nVmy/" target="_blank" rel="noopener">Message us</a>
+      <a class="btn btn-teal" href="https://www.facebook.com/share/1Ek2Q4nVmy/" data-fb-button="header" target="_blank" rel="noopener">Message us</a>
     </nav>
   </div>
 </header>
@@ -145,7 +153,7 @@
         <h1>Perfect fit,<br>made with care</h1>
         <p>Friendly, affordable alterations for dresses and suits, plus zippers and everyday repairs. By appointment only.</p>
         <div class="buttons">
-          <a class="btn btn-pink" href="https://www.facebook.com/share/1Ek2Q4nVmy/" target="_blank" rel="noopener">Message to book a fitting</a>
+          <a class="btn btn-pink" href="https://www.facebook.com/share/1Ek2Q4nVmy/" data-fb-button="hero" target="_blank" rel="noopener">Message to book a fitting</a>
           <a class="btn btn-white" href="#services">See prices</a>
         </div>
       </div>
@@ -271,7 +279,7 @@
           <h2>Book a fitting</h2>
           <p>Message Julie on Facebook to set up a time. The studio address is shared once your appointment is booked.</p>
           <div class="buttons">
-            <a class="btn btn-white" href="https://www.facebook.com/share/1Ek2Q4nVmy/" target="_blank" rel="noopener">Message Julie on Facebook</a>
+            <a class="btn btn-white" href="https://www.facebook.com/share/1Ek2Q4nVmy/" data-fb-button="contact" target="_blank" rel="noopener">Message Julie on Facebook</a>
           </div>
         </div>
         <div class="contact-info">
@@ -285,7 +293,18 @@
 
 </main>
 
-<footer class="site-footer">© <span id="year">2026</span> Alterations by Julie · Thornton, CO</footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Alterations by Julie · Thornton, CO</p>
+  <p class="privacy">This site uses Google Analytics, which sets cookies, to count visits and button taps. No personal information is collected by this site. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a></p>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Sends a "facebook_click" event to Google Tag Manager when a Message button is tapped
+  document.querySelectorAll('[data-fb-button]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      window.dataLayer.push({ event: 'facebook_click', button_location: a.dataset.fbButton });
+    });
+  });
+</script>
 </body>
 </html>

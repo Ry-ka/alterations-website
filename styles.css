@@ -142,7 +142,8 @@ p { margin: 0; }
 .contact-info { flex: 2 1 260px; padding: 44px; display: flex; flex-direction: column; gap: 18px; font-size: 17px; }
 .contact-info .eyebrow { color: var(--teal); display: block; }
 
-.site-footer { padding: 24px; text-align: center; font-size: 14px; color: var(--muted); border-top: 3px dotted var(--pink-line); }
+.site-footer { padding: 24px; text-align: center; font-size: 14px; color: var(--muted); border-top: 3px dotted var(--pink-line); display: flex; flex-direction: column; gap: 6px; }
+.site-footer .privacy { font-size: 13px; max-width: 640px; margin: 0 auto; }
 
 /* Tablets */
 @media (max-width: 860px) {
